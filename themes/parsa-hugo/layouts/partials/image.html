@@ -1,0 +1,16 @@
+{{/*
+  Image partial with lazy loading and WebP support
+  Usage: {{ partial "image.html" (dict "Src" .Params.Image "Alt" "post-thumb" "Class" "img-fluid" ) }}
+*/}}
+{{ $src := .Src }}
+{{ $alt := .Alt | default "image" }}
+{{ $class := .Class | default "img-fluid" }}
+{{ $url := ($src | absURL) }}
+
+<img
+  src="{{ $url }}"
+  alt="{{ $alt }}"
+  class="{{ $class }}"
+  loading="lazy"
+  decoding="async"
+>

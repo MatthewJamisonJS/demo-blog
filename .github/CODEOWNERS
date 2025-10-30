@@ -1,0 +1,22 @@
+# CODEOWNERS file for demo-blog
+# This file indicates who should review PRs that modify different parts of the codebase
+# GitHub will request a review from these owners when a PR touches code they're responsible for
+
+# Global code owners - require review on all changes
+* @MatthewJamisonJS
+
+# Content ownership
+content/ @MatthewJamisonJS
+/content/blog/ @MatthewJamisonJS
+
+# Theme and styling
+themes/ @MatthewJamisonJS
+static/ @MatthewJamisonJS
+assets/ @MatthewJamisonJS
+
+# Configuration
+config/ @MatthewJamisonJS
+hugo.toml @MatthewJamisonJS
+
+# Deployment and CI
+.github/ @MatthewJamisonJS

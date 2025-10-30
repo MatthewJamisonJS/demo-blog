@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /api/
+
+Sitemap: https://demo-blog.pages.dev/sitemap.xml
+
+User-agent: AdsBot-Google
+Allow: /
